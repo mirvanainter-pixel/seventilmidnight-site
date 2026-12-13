@@ -36,7 +36,7 @@
     var btns = head.querySelectorAll('.arr');
     if (btns.length !== 2) return;
     btns[0].disabled = rail.scrollLeft < 4;
-    btns[1].disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 4;
+    btns[1].disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 60;
   }
   document.querySelectorAll('.rail').forEach(function (rail) {
     updateArrows(rail);
